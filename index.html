@@ -1,63 +1,126 @@
-<!DOCTYPE htmal>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>AlertSarkari</title>
-    <link rel="stylesheet"
-href="style.css">
-<head>  
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,
+intial-scale=1.0">
+    <title>AlertSarkari - Goverment Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
 
     <header>
-        <h1>AlertSarkari</h1>
-        <p>Your Goverment Job Search Portal</p>
+        <div class="navbar">
+            <h1>AlertSarkari</h1>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#jobs">Latest Jobs</a>
+                <a href="#categories">Categories</a>
+              
+                <a href="#about">About</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h2>Find Your Dream Goverment Job</h2>
+    <main id=""home">
+    
+        <section class="hero">
+            <h2>Find Your Dream Goverment Job</h2>
+            <p>Get the latest goverment job notifications in one place.</p>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Seaech by job or organization...">
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="Railway">Railway</option>
+                    <option value="SSC">SSC</option>
+                    <option value="Banking">Banking</option>
+                </select>
+            </div>
+        </section>
+    
+        <section class="staticstics">
+            <div class="stat-card">
+                <h3>05</h3>
+                <p>Sample Jobs</p>
+            </div>
 
-        <input type="text" placeholder="Search Goverment Jobs">
+            <div class="stat-card">
+                <h3>04</h3>
+                <p>Deoartments</p>
+            </div>
 
-        <button>Search</button>
+            <div class="stat-card"?>
+                <h3>2026</h3>
+                <p>Project Year</p>
+            </div>
+        </section>
 
-        <div class="job-card">
+        <section id="categories" class="categories">
+            <h2>Job Categories</h2>
+            <div class="category-list">
+                <span>Railway</span>
+                <span>SSC</span>
+                <span>Banking</span>
+            </div>
+        </section>
 
-            <h3>Railway Recruitment 2026</h3>
+        <section id="jobs" class="jobs-section">
+            <h2>Latest Goverment Jobs</h2>
+            <p class="demo-note">Demo recruitment records for prototype presentation.</p>
 
-            <p>Department: Indian Railways</p>
+            <div class="job-container">
 
-            <p>Qualification: Graduation</p>
+                <div class="job-card" data-category="railway">
+                    <span class="tag">Railway </span>
+                    <h3>Railway Recruitment 2026</h3>
+                    <p><b>Department:</b>Indian Railways</p>
+                    <p><b>Qualification:</b>Graduation</p>
+                    <p><b>Vacancies:</b>500 (Demo)</p>
+                    <p><b>Last Date:</b>30 January 2027 (Demo)</p>
+                    <button onclick="showDetails('Railway Recruitment 2026')">View Details</button>
+                </div>
 
-            <p>Age Limit: 18 to 33 Years</p>
+                <div class="job-card" data-category="ssc">
+                    <span class="tag">SSC</span>
+                    <h3>SSC Recruitment 2026</h3>
+                    <p><b>Department:</b>Staff Selection Commission</p>
+                    <p><b>Qualification:</b>12th Pass</p>
+                    <p><b>Vacancies:</b>250 (Demo)</p>
+                    <p><b>Last Date:</b>15 February 2027 (Demo)</p>
+                    <button onclick="showDetails('SSC Recruitment 2026')">View Details</button>
+                </div>
 
-            <p>Last Date: 30 January 2027</p>
+                <div class="job-card" data-category="banking">
+                    <span class="tag">Banking</span>
+                    <h3>Banking Recruitment 2026</h3>
+                    <p><b>Department:</b>Public Sector Bank</p>
+                    <p><b>Qualification:</b>Graduation</p>
+                    <p><b>Vacancies:</b>100 (Demo)</p>
+                    <p><b>Last Date:</b>February 2027 (Demo)</p>
+                    <button onclick="showDetails('Banking Recruitment 2026')">View Details</button>
+                </div>
 
-            <button>Apply Now</button>
+            </div>
 
-        </div>
+            <p id="noResults" style="display:none;">No matching jobs found.</p>
+        </section>
 
-        <div class="job-card">
-
-            <h3>SSC Recruitment 2026</h3>
-
-            <p>Department: Staff Selection Commission</p>
-
-            <p>Qualification: 12th Pass</p>
-
-            <p>Age Limit: 18 to 28 Years</p>
-
-            <p>Last Date: 15 February 2027</p>
-            
-            <button>Apply Now</button>
-
-        </div>
+        <section id="about" class="about">
+            <h2>About AlertSarkari</h2>
+            <p>AlertSarkari is a goverment job information portal prototype
+                designed to organize recruitment notifications and help job 
+                seekers find relevent information.</p>
+        </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 AlertSarkari. All Rights Reserved.</p>
-
-        <p>Govrment Job Information Portal</p>
-
+        <p>&copy; 2026 AlertSarkari.All Rights Reserved.</p>
+        <p>Demo Prototype | Verify recruitment details through official websites.</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
